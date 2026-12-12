@@ -62,7 +62,7 @@ if (newsletterForm) {
       },
       body: JSON.stringify({
         email: email,
-        _subject: "🚀 New Newsletter Subscriber - Victory Games",
+        _subject: "🧋 New Newsletter Subscriber - Munching Games",
         message: "New subscriber: " + email
       })
     })
