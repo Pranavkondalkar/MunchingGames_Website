@@ -30,4 +30,4 @@ Then open <http://localhost:8000>.
 
 ### Contact
 
-[Pranavkondalkar@gmail.com](mailto:Pranavkondalkar@gmail.com)
+[munchinggamestudio@gmail.com](mailto:munchinggamestudio@gmail.com)
