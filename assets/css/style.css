@@ -525,6 +525,11 @@ body {
   object-position: bottom;
 }
 
+.game-card-featured .game-img-fill {
+  object-fit: cover;
+  object-position: center;
+}
+
 @media (min-width: 993px) {
   .game-card-featured {
     grid-column: 1 / -1;
