@@ -530,6 +530,23 @@ body {
   object-position: center;
 }
 
+.game-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: auto;
+}
+
+/* 16:9 cover with artwork up to its edges: show nearly all of it */
+.game-card-wide .game-card-image {
+  aspect-ratio: 16 / 9;
+}
+
+.game-badge-bottom {
+  top: auto;
+  bottom: 12px;
+}
+
 @media (min-width: 993px) {
   .game-card-featured {
     grid-column: 1 / -1;
@@ -541,6 +558,10 @@ body {
     aspect-ratio: auto;
     border-bottom: 0;
     border-right: 3px solid var(--clr-ink);
+  }
+
+  .game-card-wide .game-card-image {
+    flex-basis: 51%;
   }
 
   .game-card-featured .game-img {
@@ -842,6 +863,10 @@ body {
 
   .game-card-compact .btn {
     align-self: center;
+  }
+
+  .game-card-actions {
+    justify-content: center;
   }
 
   .newsletter-card {
