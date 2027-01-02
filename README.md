@@ -18,7 +18,7 @@
 * **Paws in Pocket** - [get it on Google Play](https://play.google.com/store/apps/details?id=com.munchinggames.pawsinpocket)
 * **Bubble Shooter Pop** - [play on itch.io](https://pranavkondalkar.itch.io/bubble-shooter-pop)
 * **Astro Flap** - [play on itch.io](https://pranavkondalkar.itch.io/astroflap)
-* **Munchy Junction** - coming soon, [play the demo on itch.io](https://pranavkondalkar.itch.io/munchy-junction)
+* **Munchy Junction** - [get it on Google Play](https://play.google.com/store/apps/details?id=com.munchinggames.munchyjunction) or [play the demo on itch.io](https://pranavkondalkar.itch.io/munchy-junction)
 * **Astro Flap 2** - coming soon
 
 ### Run Locally
